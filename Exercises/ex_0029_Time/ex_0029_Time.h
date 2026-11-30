@@ -4,11 +4,17 @@
 #define EX_0029_TIME_H
 
 // Standard includes
-
+typedef struct {
+    int hh;
+    int mm;
+    int ss;
+} Time;
 // Local includes
-
+ 
 // Types
 
 // Function prototypes
-
+Time ex_0029_InitTime(int hh, int mm, int ss);
+void ex_0029_PrintTime(Time t);
+void ex_0029_Time(void);
 #endif // EX_0029_TIME_H

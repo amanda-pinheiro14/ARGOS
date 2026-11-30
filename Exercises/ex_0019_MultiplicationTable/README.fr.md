@@ -1,4 +1,4 @@
- <!-- Generated at publication from metadata.json — do not edit by hand -->
+<!-- Generated at publication from metadata.json — do not edit by hand -->
 
 # 0019 — Multiplication Table
 

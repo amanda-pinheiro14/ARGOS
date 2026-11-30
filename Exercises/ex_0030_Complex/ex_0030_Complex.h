@@ -4,7 +4,10 @@
 #define EX_0030_COMPLEX_H
 
 // Standard includes
-
+typedef struct {
+    double real;
+    double imaginary;
+} Complex;
 // Local includes
 
 // Types
