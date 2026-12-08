@@ -1,0 +1,10 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Sum Of",
+  "description": "Write a variadic function that returns the sum of a variable number of integers passed after their count.",
+  "difficulty": "easy",
+  "language": "c",
+  "skills": [
+    "variadic_functions"
+  ]
+}

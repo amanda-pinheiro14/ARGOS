@@ -1,0 +1,10 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Apply Callback",
+  "description": "Write a function that calls a handler function pointer with the position of every event matching a given code and returns the number of calls.",
+  "difficulty": "medium",
+  "language": "c",
+  "skills": [
+    "function_pointers"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Matrix Sum Vla",
+  "description": "Write a function that returns the sum of the elements of an integer matrix of any size received as a variable-length array.",
+  "difficulty": "medium",
+  "language": "c",
+  "skills": [
+    "arrays_2d_parameters"
+  ]
+}

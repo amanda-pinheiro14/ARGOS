@@ -1,0 +1,10 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Sort By Criterion",
+  "description": "Write the two qsort comparison functions that sort an array of doubles in ascending and descending order, and a function that sorts an array of doubles with qsort and a given comparison function.",
+  "difficulty": "medium",
+  "language": "c",
+  "skills": [
+    "function_pointers"
+  ]
+}

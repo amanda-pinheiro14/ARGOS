@@ -56,14 +56,15 @@
     },
     {
       "name": "Arrays",
-      "pointsToComplete": 10,
+      "pointsToComplete": 11,
       "exercises": [
         "ex_0023_CompareArray",
         "ex_0024_PrintArray",
         "ex_0025_FillArray",
         "ex_0026_ArraySum",
         "ex_0027_Array2DSum",
-        "ex_0028_DotProduct"
+        "ex_0028_DotProduct",
+        "ex_0142_MatrixAdd"
       ]
     },
     {
@@ -143,6 +144,30 @@
       "exercises": [
         "ex_0291_WeekDayLetter",
         "ex_0293_ReverseSentences"
+      ]
+    },
+    {
+      "name": "2d arrays as parameters",
+      "pointsToComplete": 2,
+      "exercises": [
+        "ex_0294_MatrixSumVla"
+      ]
+    },
+    {
+      "name": "Variadic functions",
+      "pointsToComplete": 1,
+      "exercises": [
+        "ex_0295_SumOf"
+      ]
+    },
+    {
+      "name": "Function pointers",
+      "pointsToComplete": 11,
+      "exercises": [
+        "ex_0036_FunctionsPointers",
+        "ex_0215_ApplyCallback",
+        "ex_0217_MapFunction",
+        "ex_0219_SortByCriterion"
       ]
     }
   ]

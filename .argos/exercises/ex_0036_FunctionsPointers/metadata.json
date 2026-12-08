@@ -1,0 +1,10 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Functions Pointers",
+  "description": "Write a function that applies a function passed as a pointer to every element of a double array, in place.",
+  "difficulty": "hard",
+  "language": "c",
+  "skills": [
+    "function_pointers"
+  ]
+}

@@ -87,6 +87,14 @@
     "fr": "arithmétique des pointeurs",
     "en": "pointer arithmetic"
   },
+  "arrays_2d_parameters": {
+    "fr": "tableaux 2D en paramètre",
+    "en": "2D arrays as parameters"
+  },
+  "variadic_functions": {
+    "fr": "fonctions variadiques",
+    "en": "variadic functions"
+  },
   "function_pointers": {
     "fr": "pointeurs de fonction",
     "en": "function pointers"

@@ -211,10 +211,12 @@ Keep it open while you work: it refreshes by itself after each `check`.
 | 0033 | [Swap Ptr](.argos/exercises/ex_0033_SwapPtr/README.en.md) · [fr](.argos/exercises/ex_0033_SwapPtr/README.fr.md) | pass by address | 🟢 easy |
 | 0034 | [Reset](.argos/exercises/ex_0034_Reset/README.en.md) · [fr](.argos/exercises/ex_0034_Reset/README.fr.md) | pointers / dereferencing | 🟢 easy |
 | 0035 | [Reset Pointer](.argos/exercises/ex_0035_ResetPointer/README.en.md) · [fr](.argos/exercises/ex_0035_ResetPointer/README.fr.md) | pointers / dereferencing | 🟡 medium |
+| 0036 | [Functions Pointers](.argos/exercises/ex_0036_FunctionsPointers/README.en.md) · [fr](.argos/exercises/ex_0036_FunctionsPointers/README.fr.md) | function pointers | 🔴 hard |
 | 0110 | [Minmax](.argos/exercises/ex_0110_Minmax/README.en.md) · [fr](.argos/exercises/ex_0110_Minmax/README.fr.md) | pass by address | 🟢 easy |
 | 0111 | [Div Mod](.argos/exercises/ex_0111_DivMod/README.en.md) · [fr](.argos/exercises/ex_0111_DivMod/README.fr.md) | pass by address | 🟡 medium |
 | 0114 | [Accumulate Stats](.argos/exercises/ex_0114_AccumulateStats/README.en.md) · [fr](.argos/exercises/ex_0114_AccumulateStats/README.fr.md) | pass by address | 🟡 medium |
 | 0115 | [Clamp Inplace](.argos/exercises/ex_0115_ClampInplace/README.en.md) · [fr](.argos/exercises/ex_0115_ClampInplace/README.fr.md) | pass by address | 🟡 medium |
+| 0142 | [Matrix Add](.argos/exercises/ex_0142_MatrixAdd/README.en.md) · [fr](.argos/exercises/ex_0142_MatrixAdd/README.fr.md) | 2D arrays / matrices, 2D arrays as parameters | 🟢 easy |
 | 0182 | [String Via Ptr](.argos/exercises/ex_0182_StringViaPtr/README.en.md) · [fr](.argos/exercises/ex_0182_StringViaPtr/README.fr.md) | pointers / dereferencing | 🟢 easy |
 | 0183 | [Count Via Ptr](.argos/exercises/ex_0183_CountViaPtr/README.en.md) · [fr](.argos/exercises/ex_0183_CountViaPtr/README.fr.md) | pointers / dereferencing | 🟢 easy |
 | 0184 | [Deref Modify](.argos/exercises/ex_0184_DerefModify/README.en.md) · [fr](.argos/exercises/ex_0184_DerefModify/README.fr.md) | pointers / dereferencing | 🟡 medium |
@@ -229,12 +231,17 @@ Keep it open while you work: it refreshes by itself after each `check`.
 | 0200 | [Dynamic Vector](.argos/exercises/ex_0200_DynamicVector/README.en.md) · [fr](.argos/exercises/ex_0200_DynamicVector/README.fr.md) | dynamic allocation | 🟡 medium |
 | 0201 | [Read N Values](.argos/exercises/ex_0201_ReadNValues/README.en.md) · [fr](.argos/exercises/ex_0201_ReadNValues/README.fr.md) | dynamic allocation | 🟡 medium |
 | 0207 | [Alloc 2D Grid](.argos/exercises/ex_0207_Alloc2dGrid/README.en.md) · [fr](.argos/exercises/ex_0207_Alloc2dGrid/README.fr.md) | 2D dynamic allocation | 🟡 medium |
+| 0215 | [Apply Callback](.argos/exercises/ex_0215_ApplyCallback/README.en.md) · [fr](.argos/exercises/ex_0215_ApplyCallback/README.fr.md) | function pointers | 🟡 medium |
+| 0217 | [Map Function](.argos/exercises/ex_0217_MapFunction/README.en.md) · [fr](.argos/exercises/ex_0217_MapFunction/README.fr.md) | function pointers | 🟡 medium |
+| 0219 | [Sort By Criterion](.argos/exercises/ex_0219_SortByCriterion/README.en.md) · [fr](.argos/exercises/ex_0219_SortByCriterion/README.fr.md) | function pointers | 🟡 medium |
 | 0288 | [Size Of Type](.argos/exercises/ex_0288_SizeOfType/README.en.md) · [fr](.argos/exercises/ex_0288_SizeOfType/README.fr.md) | sizeof operator, strings | 🟢 easy |
 | 0289 | [Bytes Needed](.argos/exercises/ex_0289_BytesNeeded/README.en.md) · [fr](.argos/exercises/ex_0289_BytesNeeded/README.fr.md) | sizeof operator, dynamic allocation | 🟢 easy |
 | 0290 | [Make Array](.argos/exercises/ex_0290_MakeArray/README.en.md) · [fr](.argos/exercises/ex_0290_MakeArray/README.fr.md) | dynamic allocation | 🟢 easy |
 | 0291 | [Week Day Letter](.argos/exercises/ex_0291_WeekDayLetter/README.en.md) · [fr](.argos/exercises/ex_0291_WeekDayLetter/README.fr.md) | arrays of pointers, strings | 🟢 easy |
 | 0292 | [Duplicate String](.argos/exercises/ex_0292_DuplicateString/README.en.md) · [fr](.argos/exercises/ex_0292_DuplicateString/README.fr.md) | dynamic allocation, strings | 🟢 easy |
 | 0293 | [Reverse Sentences](.argos/exercises/ex_0293_ReverseSentences/README.en.md) · [fr](.argos/exercises/ex_0293_ReverseSentences/README.fr.md) | arrays of pointers, strings | 🟡 medium |
+| 0294 | [Matrix Sum Vla](.argos/exercises/ex_0294_MatrixSumVla/README.en.md) · [fr](.argos/exercises/ex_0294_MatrixSumVla/README.fr.md) | 2D arrays as parameters | 🟡 medium |
+| 0295 | [Sum Of](.argos/exercises/ex_0295_SumOf/README.en.md) · [fr](.argos/exercises/ex_0295_SumOf/README.fr.md) | variadic functions | 🟢 easy |
 <!-- CATALOGUE:END -->
 
 ## License

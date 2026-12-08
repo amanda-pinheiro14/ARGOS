@@ -1,0 +1,11 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Matrix Add",
+  "description": "Write a function that adds two integer matrices with a compile-time number of columns, the number of rows being passed after the arrays.",
+  "difficulty": "easy",
+  "language": "c",
+  "skills": [
+    "arrays_2d",
+    "arrays_2d_parameters"
+  ]
+}
