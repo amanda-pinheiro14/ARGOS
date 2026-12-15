@@ -1,0 +1,15 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Grade List Update",
+  "description": "Define the types of a linked list of grades and write the functions that create an empty list, insert a grade at its front, update the grade of a given exam and build and update a list from arrays.",
+  "difficulty": "medium",
+  "language": "c",
+  "skills": [
+    "linked_lists",
+    "structs",
+    "pointers_to_structs",
+    "dynamic_allocation",
+    "typedef_enum_union",
+    "while_loop"
+  ]
+}

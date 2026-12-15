@@ -130,5 +130,9 @@
   "modularization_headers": {
     "fr": "modularisation / fichiers d'en-tête",
     "en": "modularization / header files"
+  },
+  "linked_lists": {
+    "fr": "listes chaînées",
+    "en": "linked lists"
   }
 }

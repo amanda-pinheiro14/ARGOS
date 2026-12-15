@@ -1,0 +1,14 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Temperature List Create",
+  "description": "Define the types of a linked list of temperatures and write the functions that create an empty list, insert a value at its front and build a list from an array.",
+  "difficulty": "medium",
+  "language": "c",
+  "skills": [
+    "linked_lists",
+    "structs",
+    "pointers_to_structs",
+    "dynamic_allocation",
+    "typedef_enum_union"
+  ]
+}

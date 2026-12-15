@@ -1,0 +1,15 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Student List Delete",
+  "description": "Implement a linked list of students with first and last pointers, with append at the end, update by id and deletion by id.",
+  "difficulty": "hard",
+  "language": "c",
+  "skills": [
+    "linked_lists",
+    "structs",
+    "pointers_to_structs",
+    "dynamic_allocation",
+    "typedef_enum_union",
+    "strings"
+  ]
+}

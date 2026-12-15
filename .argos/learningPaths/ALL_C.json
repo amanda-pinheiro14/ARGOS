@@ -169,6 +169,15 @@
         "ex_0217_MapFunction",
         "ex_0219_SortByCriterion"
       ]
+    },
+    {
+      "name": "Linked lists",
+      "pointsToComplete": 9,
+      "exercises": [
+        "ex_0265_TemperatureListCreate",
+        "ex_0266_GradeListUpdate",
+        "ex_0275_StudentListDelete"
+      ]
     }
   ]
 }

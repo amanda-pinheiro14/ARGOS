@@ -234,6 +234,9 @@ Keep it open while you work: it refreshes by itself after each `check`.
 | 0215 | [Apply Callback](.argos/exercises/ex_0215_ApplyCallback/README.en.md) · [fr](.argos/exercises/ex_0215_ApplyCallback/README.fr.md) | function pointers | 🟡 medium |
 | 0217 | [Map Function](.argos/exercises/ex_0217_MapFunction/README.en.md) · [fr](.argos/exercises/ex_0217_MapFunction/README.fr.md) | function pointers | 🟡 medium |
 | 0219 | [Sort By Criterion](.argos/exercises/ex_0219_SortByCriterion/README.en.md) · [fr](.argos/exercises/ex_0219_SortByCriterion/README.fr.md) | function pointers | 🟡 medium |
+| 0265 | [Temperature List Create](.argos/exercises/ex_0265_TemperatureListCreate/README.en.md) · [fr](.argos/exercises/ex_0265_TemperatureListCreate/README.fr.md) | linked lists, structures (struct), pointers to structures, dynamic allocation, typedef / enum / union | 🟡 medium |
+| 0266 | [Grade List Update](.argos/exercises/ex_0266_GradeListUpdate/README.en.md) · [fr](.argos/exercises/ex_0266_GradeListUpdate/README.fr.md) | linked lists, structures (struct), pointers to structures, dynamic allocation, typedef / enum / union, while loop | 🟡 medium |
+| 0275 | [Student List Delete](.argos/exercises/ex_0275_StudentListDelete/README.en.md) · [fr](.argos/exercises/ex_0275_StudentListDelete/README.fr.md) | linked lists, structures (struct), pointers to structures, dynamic allocation, typedef / enum / union, strings | 🔴 hard |
 | 0288 | [Size Of Type](.argos/exercises/ex_0288_SizeOfType/README.en.md) · [fr](.argos/exercises/ex_0288_SizeOfType/README.fr.md) | sizeof operator, strings | 🟢 easy |
 | 0289 | [Bytes Needed](.argos/exercises/ex_0289_BytesNeeded/README.en.md) · [fr](.argos/exercises/ex_0289_BytesNeeded/README.fr.md) | sizeof operator, dynamic allocation | 🟢 easy |
 | 0290 | [Make Array](.argos/exercises/ex_0290_MakeArray/README.en.md) · [fr](.argos/exercises/ex_0290_MakeArray/README.fr.md) | dynamic allocation | 🟢 easy |
